@@ -1,0 +1,42 @@
+github-cyber-hunt.css
+
+/* ==UserStyle==
+@name           GitHub Cyber Hunt
+@namespace      github.com/openstyles/stylus
+@version        1.0.0
+@description    Tema estilo Cyber Hunt para GitHub
+@author         Você
+==/UserStyle== */
+
+@-moz-document domain("github.com") {
+    body {
+        background-color: #0f0f1f !important;
+        color: #8cfffa !important;
+    }
+
+    a {
+        color: #ff4cff !important;
+    }
+
+    .markdown-body {
+        color: #e0e0ff !important;
+    }
+
+    header, .Header, .UnderlineNav, .border-bottom {
+        background-color: #1a1a2e !important;
+    }
+
+    .btn, .btn-primary {
+        background-color: #ff00ff !important;
+        color: #fff !important;
+        border: none !important;
+    }
+
+    .btn:hover, .btn-primary:hover {
+        background-color: #ff4cff !important;
+    }
+    code, pre {
+        background-color: #1b1b33 !important;
+        color: #0ff !important;
+    }
+}
